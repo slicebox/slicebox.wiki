@@ -1,0 +1,1 @@
+Slicebox is an open-source project under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0). It is an initiative of the [NIMSA](http://nimsa.se/) research group at the [Sahlgrenska Academy Hospital](https://www.sahlgrenska.se/) in Gothenburg, Sweden.
