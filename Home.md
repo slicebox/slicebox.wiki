@@ -8,4 +8,4 @@ This is the installation and user guide for slicebox.
 6. [[Staying Organized|Staying Organized]]
 7. [[Automating Data Transfer using Forwarding|Automating Data Transfer using Forwarding]]
 8. [[Integrating with Applications|Integrating with Applications]]
-9. [[Howto: Connecting Two Private Instances using a Public Intermediator]]
+9. [[Howto: Connecting Two Private Instances using a Public Mediator]]
