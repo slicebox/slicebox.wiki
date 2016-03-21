@@ -2,9 +2,7 @@ A central feature of slicebox is the possibility to send and receive medical ima
 
 ### Windows - running Slicebox as a scheduled task
 
-Download and install the universal zip archive as described in [Installing a Private Slicebox](https://github.com/slicebox/slicebox/wiki/Installing-a-Private-Slicebox).
-
-Slicebox does not (yet) provide an installer for Windows which configures slicebox to run as a Windows service. A similar behavior can be achieved using "Scheduled Tasks" in Windows.
+Download and install the universal zip archive as described in [Installing a Private Slicebox](https://github.com/slicebox/slicebox/wiki/Installing-a-Private-Slicebox). Slicebox does not (yet) provide an installer for Windows which configures slicebox to run as a Windows service, but a similar behavior can be achieved using "Scheduled Tasks" in Windows.
 
 * Open the Windows Task Scheduler
 * From the menu, select Action -> Create Task...
@@ -17,7 +15,7 @@ There should now be a slicebox task in the list of active tasks. Restart the com
 
 ### Linux (Debian) - installation and configuration
 
-We provide `.deb` and `.rpm` packages, both available on [Bintray](https://bintray.com/slicebox/slicebox/installers/_latestVersion). These installers set up slicebox to run as a background process, or service. Install `.deb` packages using the command
+We provide a `.deb` package for installing slicebox, available on [Bintray](https://bintray.com/slicebox/slicebox/installers/_latestVersion). This installer sets up slicebox to run as a service. Install the `.deb` package using the command
 ```
 sudo dpkg -i <package name>.deb
 ```
@@ -38,7 +36,7 @@ Folder                       | User     | Description
 
 The service can be controlled using commands such as `sudo restart slicebox`, `sudo stop slicebox` and `sudo status slicebox`.
 
-During the installation a user and group named slicebox is created, as indicated in the table above. The service is run using this user, which means that files created by slicebox (such as the database files and stored DICOM files) must reside in a directory in which the slicebox user has the necessary permissions. Upon installation, the default settings in `/etc/slicebox/slicebox.conf` point to the installation directory itself, which is owned by root. This means that slicebox will not run correclty (there will be a log error message indicating this). We suggest the following changes:
+During the installation a user and group named slicebox is created, as indicated in the table above. The service is run using this user, which means that files created by slicebox (such as the database files and stored DICOM files) must reside in a directory in which the slicebox user has the necessary permissions. Upon installation, the default settings in `/etc/slicebox/slicebox.conf` point to the installation directory itself, which is owned by root. This means that slicebox will not run correctly (there will be a log error message indicating this). We suggest the following changes:
 
 * Create a directory `/var/slicebox` owned by the slicebox user and group. 
 * Change the following settings in the config file `/etc/slicebox/slicebox.conf`:
@@ -51,7 +49,7 @@ During the installation a user and group named slicebox is created, as indicated
 
 ### Running slicebox behind a reverse proxy
 
-* Hospitals often restrict internet access to a limited set of ports, usually ports 80 and 443 (for SSL). Slicebox instances that should communicate with hospital instances may therefore be required to run on either of these ports. This is difficult to accompish on Linux servers as users other than root are not permitted to open ports below 1024. One possibility is to run slicebox on a high port number such as 5000, and set up a reverse proxy using e.g. Apache or Nginx which redirects incoming traffic to your site example.com:80 to slicebox running on localhost:5000. When running slicebox behind a reverse proxy the service is running on a local hostname (typically localhost:5000) while it is accessed via a public hostname. The public hostname and port are specified under the configuration path `slicebox.public` in `slicebox.conf`. The resulting example configuration is
+* Hospitals often restrict internet access to a limited set of ports, usually ports 80 and 443 (for SSL). Slicebox instances that should communicate with hospital instances may therefore be required to run on either of these ports. This is difficult to accomplish on Linux servers as users other than root are not permitted to open ports below 1024. One possibility is to run slicebox on a high port number such as 5000, and set up a reverse proxy using e.g. Apache or Nginx which redirects incoming traffic to your site example.com:80 to slicebox running on localhost:5000. When running slicebox behind a reverse proxy the service is running on a local hostname (typically localhost:5000) while it is accessed via a public hostname. The public hostname and port are specified under the configuration path `slicebox.public` in `slicebox.conf`. The resulting example configuration is
 
 ```
 slicebox {
