@@ -1,7 +1,9 @@
 Slicebox is a microservice for safe sharing and easy access to medical images. The goal of the project is threefold:
+
 * to facilitate research and collaboration between hospitals and universities,
 * to act as a DICOM image server for group access to data, thus avoiding duplication,
 * to provide a storage and communications platform for creators of medical imaging applications.
+
 The service makes it easy to send images from the hosptial's PACS (image archive) to collaborators on the outside. Anonymization is handled automatically, releaving the hospital staff of the burden of making sure patient information does not leave the hospital network.
 
 Features
