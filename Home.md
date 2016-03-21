@@ -6,4 +6,6 @@ This is the installation and user guide for slicebox.
 4. [[Basic Usage|Basic Usage]]
 5. [[Sending and Receiving Images|Sending and Receiving Images]]
 6. [[Staying Organized|Staying Organized]]
-7. [[Integrating with Applications|Integrating with Applications]]
+7. [[Automating Data Transfer using Forwarding|Automating Data Transfer using Forwarding]]
+8. [[Integrating with Applications|Integrating with Applications]]
+9. [[Howto: Connecting Two Private Instances using a Public Intermediator]]
