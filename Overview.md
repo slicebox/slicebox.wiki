@@ -1,4 +1,8 @@
-Slicebox is a microservice for safe sharing and easy access to medical images. The goal of the project is to facilitate research and collaboration between hospitals and universities. The service makes it easy to send images from the hosptial's PACS (image archive) to collaborators on the outside. Anonymization is handled automatically, releaving the hospital staff of the burden of making sure patient information does not leave the hospital network.
+Slicebox is a microservice for safe sharing and easy access to medical images. The goal of the project is threefold:
+* to facilitate research and collaboration between hospitals and universities,
+* to act as a DICOM image server for group access to data, thus avoiding duplication,
+* to provide a storage and communications platform for creators of medical imaging applications.
+The service makes it easy to send images from the hosptial's PACS (image archive) to collaborators on the outside. Anonymization is handled automatically, releaving the hospital staff of the burden of making sure patient information does not leave the hospital network.
 
 Features
 --------
@@ -20,15 +24,17 @@ Slicebox provides a rich set of features for importing, exporting, managing and 
 * Setup directory watches. DICOM files dropped into a directory watched by slicebox will import the image.
 * Protection of resources and routes using authentication and authorization. Users with certain privileges can be added and removed.
 
-Example Usage
--------------
+Use Cases
+---------
 
 Our canonical use case is a hospital research group collaborating with researchers in medical image analysis at a university. Slicebox instances are installed at both sites and are setup to communicate with each other. Furthermore, the hospital instance is setup to receive images from the hospital PACS system as shown in the image below.
 
 ![example slicebox setup](https://github.com/slicebox/slicebox/blob/master/docs/hospital-uni.png "Example use case setup")
 
-Images can now be exported from PACS to the local slicebox instance easily. Exported images can be browsed and handled using slicebox's intuitive web interface. From here, images can be sent to the slicebox instance installed at the university. Slicebox will handle anonymization according to the DICOM standard before images leave the hosptial. On the university side, researchers can now access these images both using the web interface as well as an extensive REST api. We provide tight integration with Matlab, but using slicebox from other environments for technical computing is straight-forward. Benefits of storing image data in slicebox as opposed to local files include
+Images can now be exported from PACS to the local slicebox instance easily. Exported images can be browsed and handled using slicebox's intuitive web interface. From here, images can be sent to the slicebox instance installed at the university. Slicebox will handle anonymization according to the DICOM standard before images leave the hosptial. On the university side, researchers can now access these images both using the web interface as well as an extensive REST api. Benefits of storing image data in slicebox as opposed to local files include
 
 * All research group members have access to all data
 * Code can be shared more easily since data paths will work across computers
 * Organizing DICOM files is cumbersome. An API which implements the DICOM hierarchy of patient-study-series-image reduces this burden and reduces the risk of analyzing the wrong data
+
+A second use case is the development and deployment of medical imaging applications. Application makers should focus on the functionality of app itself and not have to re-invent a system for integration in the clinical workflow. Using slicebox as an image data storage and communications platform for applications provides a general and configurable solution for local and/or cloud deployment of applications. Since slicebox can be managed using a REST programming API, most software projects can be easily integrated with slicebox. 
