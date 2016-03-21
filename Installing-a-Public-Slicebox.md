@@ -2,6 +2,8 @@ A central feature of slicebox is the possibility to send and receive medical ima
 
 ### Windows - running Slicebox as a scheduled task
 
+Download and install the universal zip archive as described in [Installing a Private Slicebox](https://github.com/slicebox/slicebox/wiki/Installing-a-Private-Slicebox).
+
 Slicebox does not (yet) provide an installer for Windows which configures slicebox to run as a Windows service. A similar behavior can be achieved using "Scheduled Tasks" in Windows.
 
 * Open the Windows Task Scheduler
