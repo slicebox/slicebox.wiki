@@ -1,1 +1,4 @@
-Once slicebox is running (start scripts are in the `bin` folder), the service can be reached using a web browser. When running slicebox locally the service resides at [http://localhost:5000](http://localhost:5000).  
+Once slicebox is running (start scripts are in the `bin` folder), the service can be reached using a web browser. When running slicebox locally the service by default resides at [http://localhost:5000](http://localhost:5000).
+
+
+![Slicebox login](https://github.com/slicebox/slicebox/tree/develop/docs/images/sbx-login.png)
