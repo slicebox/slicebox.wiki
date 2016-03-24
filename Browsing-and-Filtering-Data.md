@@ -14,3 +14,6 @@ The following image shows a list of patients where all these features are availa
 
 ![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-list.png)
 
+Slicebox offers two ways of browsing your DICOM data, the Patient-Study-Series hierarchical view and a flat view of all series, with study and patient information merged into each series (table row). The two tabs on the top of the left column of the image below selects between these.
+
+![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home.png)
