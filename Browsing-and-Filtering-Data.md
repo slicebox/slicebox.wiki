@@ -50,4 +50,4 @@ An example modal with a few options for the categories source, series tags and s
 
 ![Advanced filtering modal](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering-modal.png)
 
-Selecting several options within a category such as sources are combined with logical OR, while the categories themselves are grouped using logical AND. The filtering resulting from the screenshot will show images with (John OR Collaborator 1) AND Renography AND (Study 1 OR Study 2).
+Selecting several options within a category such as sources are combined with logical OR, while the categories themselves are grouped using logical AND. The filtering resulting from the screenshot will show images with (John OR Collaborator 1) AND Renography AND (Study 1 OR Study 2). The resulting selection of images can then be further filtered using the free-text filter box and sorted as without advanced filtering.
