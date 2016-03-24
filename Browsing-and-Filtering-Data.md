@@ -26,4 +26,16 @@ Alternatively the same series can be selected in the flat series view as shown b
 
 ![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-flat.png)
 
-The series view column is divided into three tabs, "Images", "DICOM Tags" and "Details".
+The series view column is divided into three tabs, described here.
+
+#### Images
+
+This view provides basic viewing of the images contained in a series. By default, only the first image in the series will be shown in its original size using the intensity window suggested by its relevant DICOM attributes. The cog-wheel button at the top of the view opens a menu with various image viewing settings. The number of images to show can be changed along with the image size and the intensity window.
+
+#### DICOM Tags
+
+This view shows a table of all present DICOM attributes of the first image in the series. The Path column show the path of sequence tag names for each attribute. Base-level attributes have no path.
+
+#### Details
+
+This view shows slicebox-specific information stored for each series and/or image. For each image, slicebox keeps track of its origin, called Source. Examples of sources are a box connection, a watched directory or a PACS connection. Each series  has zero, one or more _tags_ and _types_. _Tags_ are free-text labels manually added by slicebox users to keep track of groups of series, such as those belonging to a particular research study. See [[Getting Organized]] for more information on this topic. _Types_ are automatically assigned labels based on expected values for selected DICOM attributes. Types are typically used for integration between slicebox and imaging applications, see [[Integrating with Applications]] for more information. The details view also contains a list of all images in the series, shown as links to each DICOM file.
