@@ -42,7 +42,7 @@ This view shows slicebox-specific information stored for each series and/or imag
 
 ## Advanced Filtering
 
-The _Patients_ and _All Series_ provides more options for filtering besides the free-text filter box above the table. The filtering symbol button on the top right corner shown in the following image opens a dialog with options for filtering on one or more sources, series tags and series types.
+The _Patients_ and _All Series_ tables provide more options for filtering besides the free-text filter box above the table. The filtering symbol button on the top right corner shown in the following image opens a dialog with options for filtering on one or more sources, series tags and series types.
 
 ![Advanced filtering](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering.png)
 
