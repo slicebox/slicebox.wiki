@@ -14,17 +14,17 @@ The following image shows a list of patients where all these features are availa
 
 ![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-list.png)
 
-Slicebox offers two ways of browsing your DICOM data, the Patient-Study-Series hierarchical view and a flat view of all series, with study and patient information merged into each series (table row). The two tabs on the top of the left column of the image below selects between these.
+Slicebox offers two ways of browsing your DICOM data, the _Patient_-_Study_-_Series_ hierarchical view and a flat view of _All Series_, with study and patient information merged into each series (table row). The two tabs on the top of the left column of the image below selects between these.
 
-![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home.png)
+![Slicebox home](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home.png)
 
 The Patient-Study-Series view initially contains a list of patients where each row corresponds to a unique patient name and patient ID combination. Clicking a row will select the corresponding patient and reduces the patient list such that it only contains the selected patient. At the same time, a list of studies for the selected patient will appear. Clicking a row in the list of studies will select the corresponding study and reduces the studies list to the selected study and opens a list of available series for the selected patient and study. When a series is selected, the right column of the home view will show information on the selected series. The below image show the home view when a patient, study and series has been selected.
 
-![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-hierarchical.png)
+![Selected series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-hierarchical.png)
 
 Alternatively the same series can be selected in the flat series view as shown below.
 
-![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-flat.png)
+![Selected flat series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-flat.png)
 
 The series view column is divided into three tabs, described here.
 
@@ -39,3 +39,15 @@ This view shows a table of all present DICOM attributes of the first image in th
 #### Details
 
 This view shows slicebox-specific information stored for each series and/or image. For each image, slicebox keeps track of its origin, called Source. Examples of sources are a box connection, a watched directory or a PACS connection. Each series  has zero, one or more _tags_ and _types_. _Tags_ are free-text labels manually added by slicebox users to keep track of groups of series, such as those belonging to a particular research study. See [[Getting Organized]] for more information on this topic. _Types_ are automatically assigned labels based on expected values for selected DICOM attributes. Types are typically used for integration between slicebox and imaging applications, see [[Integrating with Applications]] for more information. The details view also contains a list of all images in the series, shown as links to each DICOM file.
+
+## Advanced Filtering
+
+The _Patients_ and _All Series_ provides more options for filtering besides the free-text filter box above the table. The filtering symbol button on the top right corner shown in the following image opens a dialog with options for filtering on one or more sources, series tags and series types.
+
+![Advanced filtering](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering.png)
+
+An example modal with a few options for the categories source, series tags and series types are shown below.
+
+![Advanced filtering modal](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering-modal.png)
+
+Selecting several options within a category such as sources are combined with logical OR, while the categories themselves are grouped using logical AND. The filtering resulting from the screenshot will show images with (John OR Collaborator 1) AND Renography AND (Study 1 OR Study 2).
