@@ -1,1 +1,1 @@
-TODO
+One of the central use cases for slicebox is the ability to send and receive images from collaborators. The system handles anonymization automatically by anonymizing all outgoing images containing patient health information (see [[Managing Anonymization Records]] for more information on how to search and manage anonymization information).
