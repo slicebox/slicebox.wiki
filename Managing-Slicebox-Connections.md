@@ -1,1 +1,8 @@
-One of the central use cases for slicebox is the ability to send and receive images from collaborators. The system handles anonymization automatically by anonymizing all outgoing images containing patient health information (see [[Managing Anonymization Records]] for more information on how to search and manage anonymization information).
+One of the central use cases for slicebox is the ability to send and receive images from collaborators. The system handles anonymization automatically by anonymizing all outgoing images containing patient health information (see [[Managing Anonymization Records]] for more information on how to search and manage anonymization information). All parties who wish to collaborate must run a slicebox instance. These instances can be connected by one or more _box connections_. This is managed from the _Boxes_ (admin) view shown in the image below.
+
+![Boxes view](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-boxes.png)
+
+Connections in the list can be deleted and new connections can be added by clicking the _Add Box_ button. In every slicebox connection between two collaborators, at least one instance must be reachable from the other. A reachable instance has an IP address and port number that is available to the collaborator. The two instances must therefore reside within the same network (an intranet or the Internet). In a typical hospital-university collaboration the hospital slicebox instance in unreachable from the internet due to strict firewall policies. Communication is still feasible if the university instance can be setup to be reachable from the hospital. It can either be installed on a publicly available server within the university network or on a dedicated cloud server. Clicking the _Add Box_ button will bring up the following dialog.
+
+![Add box dialog](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-boxes-add.png)
+
