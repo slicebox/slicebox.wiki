@@ -14,11 +14,11 @@ A dialog appears with a list of all possible recipients. These are the slicebox 
 
 ![Selecting a receiver to send data to](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-receivers.png)
 
-After having selected a receiver, a second dialog appears. Images sent to any collaborator is always anonymized, unless already anonymous (as defined by the _patient identity removed_ (yes/no) DICOM attribute). In this stage, slicebox allows the user to customize how slicebox anonymizes the DICOM attribute _patient name_ (note that using the programmatic slicebox API, any attribute can be modified when sending data). The following image shows the default translation of patient names, which is the text _anon_ followed by a three digit sequence number starting at 001. 
+After having selected a receiver, a second dialog appears. Images sent to any collaborator is always anonymized, unless already anonymous (as defined by the _patient identity removed_ (yes/no) DICOM attribute). In this stage, slicebox allows the user to customize how the DICOM attribute _patient name_ shall be anonymized (note that using the programmatic slicebox API, any attribute can be modified when sending data). The following image shows the slicebox standard mapping of patient names, which is the text _anon_ followed by a three digit sequence number starting at 001. 
 
 ![Reviewing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending_anon1.png)
 
-This pattern is easily modified using the input fields at the top of the dialog. In the following image, the prefix is changed to _xyz project_ which hopefully is more meaningful to collaborators than _anon_. The numbering is changed to four digits.
+This pattern is easily modified using the input fields at the top of the dialog. In the following image, the prefix is changed to _xyz project_ (assuming that Springfield Public Hospital and Springfield Technical University is collaborating on a project named _xyz_). The numbering is changed to four digits.
 
 ![Customizing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending_anon2.png)
 
