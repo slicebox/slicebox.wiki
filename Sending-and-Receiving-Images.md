@@ -22,8 +22,18 @@ This pattern is easily modified using the input fields at the top of the dialog.
 
 ![Customizing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-anon2.png)
 
-Another option is the empty mapping which can applied to all patients using the _Clear_ button at the bottom of the dialog.
+Another option is the _default mapping_ which can applied to all patients using the _Clear_ button at the bottom of the dialog - a blank anonymous patient name yields the default mapping.
 
 ![Default anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-anon3.png)
 
+The default mapping is different for anonymous data and for data containing patient health information. For already anonymized data, the patient name attribute is left intact and is propagated to the receiver. For data with patient health information the default mapping is _Anonymous \<Sex\> \<Age\>_ where _\<Sex\>_ and _\<Age\>_ is the patient's gender and age respectively taken from the DICOM attributes _Patient Sex_ and _Patient Age_. For a 45 year old male patient, the anonymous patient name using the default mapping is _Anonymous M 045Y_. 
+
+Once anonymized patient names have been chosen, click _Ok_ to mark the selected data for sending. The _Home_ view will be visible again.
+
 #### Monitoring transactions
+
+When image data have been marked for sending, they are queued and sending commences as soon as the recipient is online. If the recipient becomes unavailable during transmission the transaction is paused until the receiver is back online. Sending large quantities of data is time consuming. In the _Transactions_ view, the progress can be monitored. In the following image, the result of sending the 9 patients (corresponding to 18 images) selected above.
+
+![Transactions view](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-transactions-overview.png)
+
+The single entry in the outgoing table shows that the transactions has finished and that 18 images were transferred. There are four possible states for a transaction, _waiting_, _processing_, _finished_ and _failed_. The status of a transaction is visible in the _Status_ column of the outgoing and incoming lists of transactions. A _waiting_ transaction is waiting for the recipient to go online. A _processing_ transaction is currently sending data. A _finished_ transaction has successfully transferred all queued images. A _failed_ transaction was unsuccessful and should be retried. 
