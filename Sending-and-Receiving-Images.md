@@ -16,15 +16,15 @@ A dialog appears with a list of all possible recipients. These are the slicebox 
 
 After having selected a receiver, a second dialog appears. Images sent to any collaborator is always anonymized, unless already anonymous (as defined by the _patient identity removed_ (yes/no) DICOM attribute). In this stage, slicebox allows the user to customize how slicebox anonymizes the DICOM attribute _patient name_ (note that using the programmatic slicebox API, any attribute can be modified when sending data). The following image shows the default translation of patient names, which is the text _anon_ followed by a three digit sequence number starting at 001. 
 
-![Reviewing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-anon1.png)
+![Reviewing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending_anon1.png)
 
 This pattern is easily modified using the input fields at the top of the dialog. In the following image, the prefix is changed to _xyz project_ which hopefully is more meaningful to collaborators than _anon_. The numbering is changed to four digits.
 
-![Customizing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-anon2.png)
+![Customizing anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending_anon2.png)
 
 Another option is the _default mapping_ which can applied to all patients using the _Clear_ button at the bottom of the dialog - a blank anonymous patient name yields the default mapping.
 
-![Default anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-anon3.png)
+![Default anonymous patient names](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending_anon3.png)
 
 The default mapping is different for anonymous data and for data containing patient health information. For already anonymized data, the patient name attribute is left intact and is propagated to the receiver. For data with patient health information the default mapping is _Anonymous \<Sex\> \<Age\>_ where _\<Sex\>_ and _\<Age\>_ is the patient's gender and age respectively taken from the DICOM attributes _Patient Sex_ and _Patient Age_. For a 45 year old male patient, the anonymous patient name using the default mapping is _Anonymous M 045Y_. 
 
