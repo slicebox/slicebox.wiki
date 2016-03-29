@@ -42,3 +42,8 @@ The _Incoming_ list of transactions shows transactions in which images have been
 
 ![Two incoming transactions](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-transactions-incoming.png)
 
+The list of _Incoming_ and _Outgoing_ transactions have the same two list menu commands that can be applied to one or more transactions. _Delete_ is used to remove transaction information. The corresponding images are not deleted. _Tag Series_ can be used to add to and remove tags from the series corresponding to the images received or sent. This is a powerful way of connecting image data of transactions to the _Home_ view. For instance, to delete all images of a specific transaction, add a unique tag to the series of the transactions using the _Tag Series_ menu option. Then switch to the _Home_ view. Filter the list for the created tag and remove all resulting images. 
+
+![Menu options for transactions](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-transactions-actions.png)
+
+A more detailed description of series tags is given in [[Getting Organized]].
