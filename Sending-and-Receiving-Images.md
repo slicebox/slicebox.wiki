@@ -6,7 +6,7 @@ Sending image data is carried out from the _Home_ view. First, find and select t
 
 ![Selecting data to send](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-selection.png)
 
-Using the list manu option _Send_, the user tells slicebox that the selected data should be sent to a collaborator. 
+Using the list menu option _Send_, the user tells slicebox that the selected data should be sent to a collaborator. 
 
 ![Sending data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-sending-command.png)
 
