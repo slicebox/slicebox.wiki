@@ -37,3 +37,8 @@ When image data have been marked for sending, they are queued and sending commen
 ![Transactions view](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-transactions-overview.png)
 
 The single entry in the outgoing table shows that the transactions has finished and that 18 images were transferred. There are four possible states for a transaction, _waiting_, _processing_, _finished_ and _failed_. The status of a transaction is visible in the _Status_ column of the outgoing and incoming lists of transactions. A _waiting_ transaction is waiting for the recipient to go online. A _processing_ transaction is currently sending data. A _finished_ transaction has successfully transferred all queued images. A _failed_ transaction was unsuccessful and should be retried. 
+
+The _Incoming_ list of transactions shows transactions in which images have been received. In the image below, the same 18 images have been received twice from the collaborator _Springfield Public Hospital_. The _Added_ column shows how the number of images that were actually added to slicebox. Since the two transactions contantained the exact same images (with the same anonymous patient names), zero images where added in the second transaction. This information is helpful when collaborators by mistake or otherwise sends the same batch of images more than once.
+
+![Two incoming transactions](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-transactions-incoming.png)
+
