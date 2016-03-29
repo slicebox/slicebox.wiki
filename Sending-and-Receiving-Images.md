@@ -1,1 +1,1 @@
-TODO
+As soon as one or more slicebox connections have been set up (cf. [[Managing Slicebox Connections]]), it is possible to send select image data and for collaborators to send data to you. When sending data, the relevant patients, studies or series are selected from the _Home_ view and marked for sending using the _Send_ list menu option. Past and present transactions (both sent and received images) can be monitored and browsed in the _Transactions_ view. This section will describe in detail the steps necessary to send data and how to monitor transactions.
