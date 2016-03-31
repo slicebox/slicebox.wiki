@@ -10,4 +10,5 @@ For each series, slicebox automatically assigns a _series source_ which tells th
 * **Directory** - data added to a file system directory monitored by slicebox (see [[PACS Integration]].
 * **SCP** - data sent from a PACS system or a similar DICOM node (see [[PACS Integration]]) 
 
+Using _advanced filtering_ (see [[Browsing-and-Filtering-Data#advanced-filtering]]
 #### Series Tags
