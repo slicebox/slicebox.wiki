@@ -10,5 +10,8 @@ For each series, slicebox automatically assigns a _series source_ which tells th
 * **Directory** - data added to a file system directory monitored by slicebox (see [[PACS Integration]].
 * **SCP** - data sent from a PACS system or a similar DICOM node (see [[PACS Integration]]) 
 
-Using _advanced filtering_ (see [[Browsing-and-Filtering-Data#advanced-filtering]]
+Using _advanced filtering_ (see [[Browsing and Filtering Data#advanced filtering]]) in the _Home_ view, browsing can be restricted to show only series with the selected source(s). 
+
 #### Series Tags
+
+Series sources are assigned automatically, and series types (see [[Integrating with Applications]]) are assigned autmatically based on user-defined DICOM attribute rules. There is also a need for a manual way of grouping data. Enter series tags. One or more free-text tags can be assigned to each series. Such lables are suitable for marking series belonging to a particular study or which exist for a certain purpose. Tags can be assigned in two ways, either group-wise from the lists of patients, studies or series in the _Home_ view, or for a single series in the details view of for a selected series.
