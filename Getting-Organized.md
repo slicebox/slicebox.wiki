@@ -27,3 +27,5 @@ The below images show managing tags for mulitple series at once. This is availab
 ![Managing series tags for multiple series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-multiple.png)
 
 ![Managing series tags for series in a transaction](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-transaction.png)
+
+As for series sources, _advanced filtering_ in the _Home_ view can be used to restrict browsing to show only series with the selected tag(s). 
