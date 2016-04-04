@@ -14,12 +14,16 @@ Using _advanced filtering_ (see [[Browsing and Filtering Data#advanced filtering
 
 #### Series Tags
 
-Series sources are assigned automatically, and series types (see [[Integrating with Applications]]) are assigned autmatically based on user-defined DICOM attribute rules. There is also a need for a manual way of grouping data. Enter series tags. One or more free-text tags can be assigned to each series. Such lables are suitable for marking series belonging to a particular study or which exist for a certain purpose. Tags can be assigned in two ways, either group-wise from the lists of patients, studies or series in the _Home_ view, or for a single series in the details view of for a selected series.
+Series sources are assigned automatically, and series types (see [[Integrating with Applications]]) are assigned autmatically based on user-defined DICOM attribute rules. There is also a need for a manual way of grouping data. Enter series tags. One or more free-text tags can be assigned to each series. Such lables are suitable for marking series belonging to a particular study or which exist for a certain purpose. As mentioned above, typical series tags capture the names of studies or projects.
 
-![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details1.png)
+Tags can be assigned in two ways, either group-wise from the lists of patients, studies or series in the _Home_ view, or for a single series in the details view of for a selected series. The following images show how to manage tags for the currently selected series. In the first image, the part of the series details view where tags are managed is circled. In the second image, the tag _My First Project_ has been added and a second tag is being added. While adding tags, an autocomplete feature looks for previously added tags on for all series. This speeds up the tagging process and avoids adding the same tag more than once due to slight differences in spelling or capitalization.
 
-![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details2.png)
+![Manage series tags for a series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details1.png)
 
-![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-multiple.png)
+![Adding a series tag with autocomplete](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details2.png)
 
-![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-transaction.png)
+The below images show managing tags for mulitple series at once. This is available from e.g. the _Home_ and _Transactions_ views. Select the patients, studies, series, transactions (etc.) of interest and select _Tag_ from the list menu. The dialog that appears shows existing tags among the selected series and their number. Add and/or remove tags as required.
+
+![Managing series tags for multiple series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-multiple.png)
+
+![Managing series tags for series in a transaction](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-transaction.png)
