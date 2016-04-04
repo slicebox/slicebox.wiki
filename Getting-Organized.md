@@ -15,3 +15,11 @@ Using _advanced filtering_ (see [[Browsing and Filtering Data#advanced filtering
 #### Series Tags
 
 Series sources are assigned automatically, and series types (see [[Integrating with Applications]]) are assigned autmatically based on user-defined DICOM attribute rules. There is also a need for a manual way of grouping data. Enter series tags. One or more free-text tags can be assigned to each series. Such lables are suitable for marking series belonging to a particular study or which exist for a certain purpose. Tags can be assigned in two ways, either group-wise from the lists of patients, studies or series in the _Home_ view, or for a single series in the details view of for a selected series.
+
+![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details1.png)
+
+![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details2.png)
+
+![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-multiple.png)
+
+![Collaboration with anonymous data](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-transaction.png)
