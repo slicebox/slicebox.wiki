@@ -1,1 +1,1 @@
-TODO
+A common wish is to send anonymized image data between hospital for research purposes. Since most healthcare providers implement strict data network policies, it is not possible to connect two slicebox instances
