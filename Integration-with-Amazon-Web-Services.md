@@ -1,4 +1,4 @@
-Slicebox supports storing of images on local filesystem or on AWS S3 with file system as default configuration:
+Slicebox supports storing of images on local filesystem or on Amazon Web Services (AWS) S3 with file system as default configuration:
 
 * `dicom-storage.file-system.path` - directory for image storage
 * `dicom-storage.s3.bucket` - S3 bucket for images
