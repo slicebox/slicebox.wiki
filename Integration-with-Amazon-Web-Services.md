@@ -1,1 +1,17 @@
-TODO
+Slicebox supports storing of images on local filesystem or on AWS S3 with file system as default configuration:
+
+* `dicom-storage.file-system.path` - directory for image storage
+* `dicom-storage.s3.bucket` - S3 bucket for images
+* `dicom-storage.s3.prefix` - prefix for S3 keys, objects on S3 will be stored under path 'prefix/key'
+
+Slicebox S3 integration uses AWS Java SDK using TLS by default for storing of objects on S3 and enforces server side encryption on S3 (AES-256).
+
+When running Slicebox on an AWS EC2 instance, it is recommended to use IAM roles to authorize access to the configured S3 bucket. On premises (local) Slicebox can only use S3 storage when valid AWS credentials are set - either as environment variables:
+
+* `export AWS_ACCESS_KEY_ID=...your-aws-access-key-id...`
+* `export AWS_SECRET_KEY=...your-aws-secret-key...`
+
+ or as Java system properties:
+
+* `aws.accessKeyId=...your-aws-access-key-id...`
+* `aws.secretKey=...your-aws-secret-key...``
