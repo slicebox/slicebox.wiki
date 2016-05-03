@@ -1,4 +1,4 @@
-# Amazon Simple Storage Service (S3)
+## Amazon Simple Storage Service (S3)
 Slicebox supports storing of images on local filesystem or on Amazon Web Services (AWS) S3 with file system as default configuration:
 
 * `dicom-storage.file-system.path` - directory for image storage
@@ -18,7 +18,7 @@ When running Slicebox on an AWS EC2 instance, it is recommended to use IAM roles
 * `aws.accessKeyId=<your-aws-access-key-id>`
 * `aws.secretKey=<your-aws-secret-key>`
 
-# Amazon Relational Database Service (RDS) for MySQL
+## Amazon Relational Database Service (RDS) for MySQL
 Slicebox supports both H2 and MySQL as database engines. When running on an AWS EC2 instance it is recommended to use RDS MySql instead of the H2 DB, as any data on the ephemeral storage of an instance will be lost when it is terminated. Use `slicebox.conf` to configure your database connection:, i.e. for MySQL
 
 * `database.path = "jdbc:mysql://YOUR_RDS_ENDPOINT:3306/YOUR_DB_NAME?useSSL=true&sessionVariables=sql_mode='ANSI_QUOTES'"`
