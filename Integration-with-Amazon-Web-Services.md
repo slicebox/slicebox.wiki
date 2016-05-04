@@ -19,7 +19,7 @@ When running Slicebox on an AWS EC2 instance, it is recommended to use IAM roles
 * `aws.secretKey=<your-aws-secret-key>`
 
 ## Amazon Relational Database Service (RDS) for MySQL
-Slicebox supports both H2 and MySQL as database engines. When running on an AWS EC2 instance it is recommended to use RDS MySql instead of the H2 DB, as any data on the ephemeral storage of an instance will be lost when it is terminated. Use `slicebox.conf` to configure your database connection:, i.e. for MySQL
+Slicebox supports both H2 and MySQL as database engines. When running on an AWS EC2 instance it is recommended to use RDS MySql instead of the H2 DB, as any data on the ephemeral storage of an EC2 instance will be lost when it is terminated. Use `slicebox.conf` to configure your database connection:, i.e. for MySQL
 
 * `database.path = "jdbc:mysql://<your-rds-endpoint>:3306/<your-db-name>?useSSL=true&sessionVariables=sql_mode='ANSI_QUOTES'"`
 *  `database.user = "<your-db-user>"`
