@@ -16,7 +16,7 @@ Once the import session has been created, the list of sessions shows the created
 * **Updated** The date and time this session was last updated
 ![Added import session](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-import-added.png)
 
-When an import session is selected from the list of sessions, an associated used for drag-and-drop importing of files and folders appears. Chrome browsers support dropping folders in this area which are recursively traversed and all files are imported. Other browsers support dragging and dropping one or multiple files. The image below shows the progress of importing a folder with a total of 426 files. Images can be added to a session at any time and in any sequence of dragging files or folders.
+When an import session is selected from the list of sessions, an associated area used for drag-and-drop importing of files and folders appears. Chrome browsers support dropping folders in this area which are recursively traversed and all files are imported. Other browsers support dragging and dropping one or multiple files. The image below shows the progress of importing a folder with a total of 426 files. Images can be added to a session at any time and in any sequence of dragging files or folders.
 ![Importing images in progress](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-import-progress.png)
 
 During and after the import, the selected session is updated with information on the number of imported, added and rejected files. In the example below, 425 files were imported and one file was rejected (not a DICOM file). The number of added images was only 229, since the imported directory contained one copy of a CT image with 196 slices (files). 
