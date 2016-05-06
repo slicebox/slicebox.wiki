@@ -24,3 +24,5 @@ During and after the import, the selected session is updated with information on
 
 The list of import sessions has a list menu with actions for the selected sessions. Two options exists. The *Delete* action will delete the selected sessions. This will only delete data relating to the import session and does not delete the associated image data. The *Tag Series* action lets the user add and remove tags for the series corresponding to the imported images in the selected sessions.
 ![Import session actions](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-import-actions.png)
+
+![Filtering on imports](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-import-filtering.png)
