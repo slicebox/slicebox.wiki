@@ -27,7 +27,7 @@ Slicebox supports both H2 and MySQL as database engines. When running on an AWS 
 
 ### SSL/TLS Encryption for RDS MySQL connections
 When handling health information in the cloud, you always should use SSL/TLS encyrption for all connections.
-To enable SSL/TLS connection from Slicebox to an RDS MySQL DB do the following 
+To enable SSL/TLS connection from Slicebox to an RDS MySQL DB do the following:
 
 * Read http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.SSL.html
 * Download root certificate and required intermediate certificate for your AWS region (see link)
@@ -49,7 +49,7 @@ To enable SSL/TLS connection from Slicebox to an RDS MySQL DB do the following
 
         database.path = "jdbc:mysql://<your-rds-endpoint>:3306/<your-db-name>?useSSL=true&verifyServerCertificate=true&requireSSL=true&sessionVariables=sql_mode='ANSI_QUOTES'"
         
-* Repeat these steps when updating your java version on your server or when Amazon provdies updated certificates for RDS      
+* Repeat these steps when updating your java version on your server or when Amazon provides updated certificates for RDS      
 
 
   
