@@ -15,3 +15,4 @@ This is the installation and user guide for slicebox.
 13. [[Automating Data Transfer using Forwarding]]
 14. [[Integrating with Applications]]
 15. [[Howto: Connecting Two Private Instances using a Public Mediator]]
+16. [[Advanced settings]]
