@@ -13,7 +13,7 @@ The image uses default configuration, which is most likely not what you want (fi
 
 ### Example Dockerfile with custom configuration
 
-    FROM slicebox:1.4-latest-alpine
+    FROM slicebox/slicebox:1.4-latest-alpine
 
     EXPOSE 8080
 
