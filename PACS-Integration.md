@@ -4,7 +4,7 @@ Slicebox can receive image data from any DICOM node the netwok such as a _PACS_ 
 
 SCPs can be added in the _SCP / SCU_ view in slicebox. Each SCP constitutes a channel which can be used to send data from a PACS system to slicebox and is defined by a user friendly name for internal slicebox use, an AE-title (up to 16 characters) used by the DICOM protocol to distinguish between services, and a port number (a positive integer below 65,536). In the below image, a connection for incoming data from a PACS system at Springfield University Hospital is being set up. The AE title to connect to in the PACS system is `SLICEBOX`, the hostname is that of the computer where slicebox is running, and the port number is chosen to be `34000`.
 
-![Adding an SCP](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-pacs-scp1.png)
+![Adding an SCP](images/sbx-pacs-scp1.png)
 
 Arbitrarily many SCPs can be set up, and the list menu contains the option to shut down and remove selected SCPs.
 
@@ -12,7 +12,7 @@ Arbitrarily many SCPs can be set up, and the list menu contains the option to sh
 
 Like SCPs, SCUs are managed in the _SCP / SCU_ view. An SCP is a channel for sending data from slicebox to a PACS system. The parameters of an SCU are a user friendly name, the AE title of the receiver, the host name (or IP address) of the receiver, and the port number the receiver is using. The image below shows the lists of SCPs and SCUs after an SCU to the PACS system of Springfield Hospital has been added, making two way communication with said system possible.
 
-![Adding an SCP](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-pacs-scu1.png)
+![Adding an SCP](images/sbx-pacs-scu1.png)
 
 #### Sending and Receiving Data
 
