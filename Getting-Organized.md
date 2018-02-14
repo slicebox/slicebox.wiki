@@ -18,14 +18,14 @@ Series sources are assigned automatically, and series types (see [[Integrating w
 
 Tags can be assigned in two ways, either group-wise from the lists of patients, studies or series in the _Home_ view, or for a single series in the details view of for a selected series. The following images show how to manage tags for the currently selected series. In the first image, the part of the series details view where tags are managed is circled. In the second image, the tag _My First Project_ has been added and a second tag is being added. While adding tags, an autocomplete feature looks for previously added tags on for all series. This speeds up the tagging process and avoids adding the same tag more than once due to slight differences in spelling or capitalization.
 
-![Manage series tags for a series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details1.png)
+![Manage series tags for a series](images/sbx-seriestags-details1.png)
 
-![Adding a series tag with autocomplete](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-details2.png)
+![Adding a series tag with autocomplete](images/sbx-seriestags-details2.png)
 
 The below images show managing tags for mulitple series at once. This is available from e.g. the _Home_ and _Transactions_ views. Select the patients, studies, series, transactions (etc.) of interest and select _Tag_ from the list menu. The dialog that appears shows existing tags among the selected series and their number. Add and/or remove tags as required.
 
-![Managing series tags for multiple series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-multiple.png)
+![Managing series tags for multiple series](images/sbx-seriestags-multiple.png)
 
-![Managing series tags for series in a transaction](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-seriestags-transaction.png)
+![Managing series tags for series in a transaction](images/sbx-seriestags-transaction.png)
 
 As for series sources, _advanced filtering_ in the _Home_ view can be used to restrict browsing to show only series with the selected tag(s). 
