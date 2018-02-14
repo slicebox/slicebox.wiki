@@ -12,19 +12,19 @@ The slicebox user interface uses a common component for lists. There are lists o
 
 The following image shows a list of patients where all these features are available.
 
-![Slicebox list](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-list.png)
+![Slicebox list](images/sbx-list.png)
 
 Slicebox offers two ways of browsing your DICOM data, the _Patient_-_Study_-_Series_ hierarchical view and a flat view of _All Series_, with study and patient information merged into each series (table row). The two tabs on the top of the left column of the image below selects between these.
 
-![Slicebox home](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home.png)
+![Slicebox home](images/sbx-home.png)
 
 The Patient-Study-Series view initially contains a list of patients where each row corresponds to a unique patient name and patient ID combination. Clicking a row will select the corresponding patient and reduces the patient list such that it only contains the selected patient. At the same time, a list of studies for the selected patient will appear. Clicking a row in the list of studies will select the corresponding study and reduces the studies list to the selected study and opens a list of available series for the selected patient and study. When a series is selected, the right column of the home view will show information on the selected series. The below image show the home view when a patient, study and series has been selected.
 
-![Selected series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-hierarchical.png)
+![Selected series](images/sbx-home-selected-series-hierarchical.png)
 
 Alternatively the same series can be selected in the flat series view as shown below.
 
-![Selected flat series](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-home-selected-series-flat.png)
+![Selected flat series](images/sbx-home-selected-series-flat.png)
 
 The series view column is divided into three tabs, described here.
 
@@ -44,10 +44,10 @@ This view shows slicebox-specific information stored for each series and/or imag
 
 The _Patients_ and _All Series_ tables provide more options for filtering besides the free-text filter box above the table. The filtering symbol button on the top right corner shown in the following image opens a dialog with options for filtering on one or more sources, series tags and series types.
 
-![Advanced filtering](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering.png)
+![Advanced filtering](images/sbx-advanced-filtering.png)
 
 An example modal with a few options for the categories source, series tags and series types are shown below.
 
-![Advanced filtering modal](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-advanced-filtering-modal.png)
+![Advanced filtering modal](images/sbx-advanced-filtering-modal.png)
 
 Selecting several options within a category such as sources are combined with logical OR, while the categories themselves are grouped using logical AND. The filtering resulting from the screenshot will show images with (John OR Collaborator 1) AND Renography AND (Study 1 OR Study 2). The resulting selection of images can then be further filtered using the free-text filter box and sorted as without advanced filtering.
