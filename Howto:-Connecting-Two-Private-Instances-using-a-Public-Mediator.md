@@ -2,8 +2,8 @@ A common wish is to send anonymized image data between hospitals for research pu
 
 The image below shows the schematic setup of using a mediator public instance to pass data between three collaborating hospitals.
 
-![Three collaborating hospitals using a single mediator](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-mediator-schematic.png)
+![Three collaborating hospitals using a single mediator](images/sbx-mediator-schematic.png)
 
 The following image shows the corresponding forwarding rules for this setup.
 
-![Forwarding rules for three collaborating hospitals](https://raw.githubusercontent.com/slicebox/slicebox/develop/docs/images/sbx-mediator-rules.png)
+![Forwarding rules for three collaborating hospitals](images/sbx-mediator-rules.png)
